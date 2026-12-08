@@ -154,3 +154,26 @@ html:root[data-style="funfair"] .winner-text{color:var(--ff-a); background:none;
 :root[data-style="funfair"][data-look="glass"] .winner{border-radius:28px}
 :root[data-style="funfair"][data-look="glass"] .winner::after{border-radius:28px 28px 0 0}
 :root[data-style="funfair"][data-look="glass"] .winner-text{text-shadow:3px 3px 0 rgba(255,212,0,.85)}
+
+/* G2 corners: soft squircle (Chrome 139+; other browsers keep plain rounding) */
+:root{--g2:1.35}
+the glider is the filled block and slides */
+:root[data-style="funfair"]:not([data-look="glass"]) .tabs,
+:root[data-style="funfair"]:not([data-look="glass"]) .tab,
+:root[data-style="funfair"]:not([data-look="glass"]) .tab-glider,
+:root[data-style="funfair"] .icon-btn,
+:root[data-style="funfair"] .history,
+:root[data-style="funfair"] :is(.saved li,
+.team),
+:root[data-style="funfair"] :is(#teamNames,
+.paste textarea),
+:root[data-style="funfair"] .seg,
+:root[data-style="funfair"] .seg::before,
+:root[data-style="funfair"] .seg-btn,
+:root[data-style="funfair"] .toast,
+:root[data-style="funfair"][data-look="glass"] .bar,
+:root[data-style="funfair"][data-look="glass"] .tabs::before,
+:root[data-style="funfair"][data-look="glass"] .tab,
+:root[data-style="funfair"][data-look="glass"] .tab-glider,
+:root[data-style="funfair"][data-look="glass"] .winner,
+:root[data-style="funfair"][data-look="glass"] .winner::after{corner-shape:superellipse(var(--g2))}

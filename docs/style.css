@@ -500,3 +500,19 @@ body{background:var(--page-bg,var(--bg))}
 .hub.has-pic{background:var(--hub-pic) center/cover no-repeat,rgba(42,24,56,.92);color:transparent;text-shadow:none}
 .hub.has-pic .lens{display:none}
 @media (max-width:520px){.cols{gap:5px}.colcell input[type=color]{border-radius:9px}.set-text{width:52%}}
+
+/* G2 corners: soft squircle (Chrome 139+; other browsers keep plain rounding) */
+:root{--g2:1.35}
+:focus-visible,
+.icon-btn,
+.item input[type="text"],
+.seg,
+.seg-btn,
+.share-row input,
+#qr,
+.saved li,
+.setting select,
+.winner,
+.set-text,
+.colcell input[type=color],
+.set-color{corner-shape:superellipse(var(--g2))}

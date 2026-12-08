@@ -153,3 +153,10 @@
   box-shadow:inset 0 1px 3px rgba(42,24,56,.14),inset 0 0 0 1px var(--g-rim-dim);pointer-events:none}
 :root[data-look="glass"] .tab-glider{top:12px;bottom:12px}
 :root[data-look="glass"] .seg{z-index:2}
+
+/* G2 corners: soft squircle (Chrome 139+; other browsers keep plain rounding) */
+:root{--g2:1.35}
+:root[data-look="glass"] .seg,
+:root[data-look="glass"] .seg::before,
+:root[data-look="glass"] .seg-btn,
+:root[data-look="glass"] .winner{corner-shape:superellipse(var(--g2))}
